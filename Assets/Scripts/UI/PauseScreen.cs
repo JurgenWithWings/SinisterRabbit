@@ -28,6 +28,7 @@ public class PauseScreen : MonoBehaviour {
     private void ShowPauseScreen() {
         if (GameOverManager.Instance.IsGameOver) return;
         if (Time.time < 1) return; // Prevent pausing during initial load
+        if (Time.timeScale < 1) return;
         if (isPaused) return;
 
         isPaused = true;
@@ -43,6 +44,7 @@ public class PauseScreen : MonoBehaviour {
     private void ResumeGame() {
         if (GameOverManager.Instance.IsGameOver) return;
         if (Time.time < 1) return; // Prevent pausing during initial load
+        if (Time.timeScale > 0) return;
         if (!isPaused) return;
         
         isPaused = false;

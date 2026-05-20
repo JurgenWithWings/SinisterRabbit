@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelIndex: 5
   shiftDuration: 20
-  numBrokenMachines: 15
+  numBrokenMachines: 13
   numberOfGoldenEggs: 5
