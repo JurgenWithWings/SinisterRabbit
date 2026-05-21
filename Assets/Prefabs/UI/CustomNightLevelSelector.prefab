@@ -692,6 +692,10 @@ PrefabInstance:
       value: 40
       objectReference: {fileID: 0}
     - target: {fileID: 7022862368922681960, guid: 3f9c7401c2d855447b83ea7b7b71f327, type: 3}
+      propertyPath: m_VerticalAlignment
+      value: 512
+      objectReference: {fileID: 0}
+    - target: {fileID: 7022862368922681960, guid: 3f9c7401c2d855447b83ea7b7b71f327, type: 3}
       propertyPath: m_HorizontalAlignment
       value: 2
       objectReference: {fileID: 0}

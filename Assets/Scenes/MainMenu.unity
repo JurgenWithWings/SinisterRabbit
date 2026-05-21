@@ -494,6 +494,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -47.620003
       objectReference: {fileID: 0}
+    - target: {fileID: 3156181166669513452, guid: 8c3acdf7eae4aeb408d3be4a2a6fe3c2, type: 3}
+      propertyPath: m_text
+      value: Bella
+      objectReference: {fileID: 0}
     - target: {fileID: 3524998883794869630, guid: 8c3acdf7eae4aeb408d3be4a2a6fe3c2, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -579,12 +583,16 @@ PrefabInstance:
       value: thCustomNightLevelSelector (4)
       objectReference: {fileID: 0}
     - target: {fileID: 5586263897513781534, guid: 8c3acdf7eae4aeb408d3be4a2a6fe3c2, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 16.0821
+      objectReference: {fileID: 0}
+    - target: {fileID: 5586263897513781534, guid: 8c3acdf7eae4aeb408d3be4a2a6fe3c2, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 41.399994
       objectReference: {fileID: 0}
     - target: {fileID: 5586263897513781534, guid: 8c3acdf7eae4aeb408d3be4a2a6fe3c2, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -4.346863
+      value: -0.6526947
       objectReference: {fileID: 0}
     - target: {fileID: 7996373356006466628, guid: 8c3acdf7eae4aeb408d3be4a2a6fe3c2, type: 3}
       propertyPath: m_AnchorMax.y
@@ -2564,6 +2572,10 @@ PrefabInstance:
     - target: {fileID: 2063780397744422808, guid: 8c3acdf7eae4aeb408d3be4a2a6fe3c2, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -47.620003
+      objectReference: {fileID: 0}
+    - target: {fileID: 3156181166669513452, guid: 8c3acdf7eae4aeb408d3be4a2a6fe3c2, type: 3}
+      propertyPath: m_text
+      value: Warren
       objectReference: {fileID: 0}
     - target: {fileID: 3524998883794869630, guid: 8c3acdf7eae4aeb408d3be4a2a6fe3c2, type: 3}
       propertyPath: m_Pivot.x
@@ -5393,6 +5405,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -47.620003
       objectReference: {fileID: 0}
+    - target: {fileID: 3156181166669513452, guid: 8c3acdf7eae4aeb408d3be4a2a6fe3c2, type: 3}
+      propertyPath: m_text
+      value: Barney
+      objectReference: {fileID: 0}
     - target: {fileID: 3524998883794869630, guid: 8c3acdf7eae4aeb408d3be4a2a6fe3c2, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -5730,6 +5746,10 @@ PrefabInstance:
     - target: {fileID: 2063780397744422808, guid: 8c3acdf7eae4aeb408d3be4a2a6fe3c2, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -47.620003
+      objectReference: {fileID: 0}
+    - target: {fileID: 3156181166669513452, guid: 8c3acdf7eae4aeb408d3be4a2a6fe3c2, type: 3}
+      propertyPath: m_text
+      value: The Flock
       objectReference: {fileID: 0}
     - target: {fileID: 3524998883794869630, guid: 8c3acdf7eae4aeb408d3be4a2a6fe3c2, type: 3}
       propertyPath: m_Pivot.x
@@ -7959,6 +7979,10 @@ PrefabInstance:
     - target: {fileID: 2063780397744422808, guid: 8c3acdf7eae4aeb408d3be4a2a6fe3c2, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -47.620003
+      objectReference: {fileID: 0}
+    - target: {fileID: 3156181166669513452, guid: 8c3acdf7eae4aeb408d3be4a2a6fe3c2, type: 3}
+      propertyPath: m_text
+      value: Felix Heisenfox
       objectReference: {fileID: 0}
     - target: {fileID: 3524998883794869630, guid: 8c3acdf7eae4aeb408d3be4a2a6fe3c2, type: 3}
       propertyPath: m_Pivot.x
