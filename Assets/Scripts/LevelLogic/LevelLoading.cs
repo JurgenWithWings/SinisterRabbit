@@ -89,7 +89,7 @@ public static class LevelLoading {
     /// <param name="index">The level index in AllLevelData.</param>
     public static void LoadLevel(int index) {
         if (index < 0 || index >= AllData.levels.Count) {
-            if (index == 9) {
+            if (index >= 9) {
                 LoadScene(Scene.MainMenu);
             }
             Debug.LogError("Invalid level index: " + index);
@@ -162,6 +162,8 @@ public static class LevelLoading {
     
     public static void SaveProgress(int levelIndex) {
         LoadFile();
+        if (levelIndex < GetHighestLevelCompleted()) return;
+        levelIndex = Mathf.Clamp(levelIndex, -1, AllData.levels.Count - 1);
         fileContents[0] = levelIndex.ToString();
         File.WriteAllText(SaveFilePath, string.Join(",", fileContents));
     }
