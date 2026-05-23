@@ -5,7 +5,6 @@ using UnityEngine.Rendering;
 public class Player : MonoBehaviour {
     [SerializeField] private PlayerCharacter playerCharacter;
     [SerializeField] private PlayerCamera playerCamera;
-    [SerializeField] private float sensitivity = 0.3f;
     [Space]
     [SerializeField] private CameraSpring cameraSpring;
     [SerializeField] private CameraLean cameraLean;
@@ -41,7 +40,7 @@ public class Player : MonoBehaviour {
         }
         
         CameraInput cameraInput = new() {
-            Look = InputManager.Instance.PlayerLook.Value * sensitivity,
+            Look = InputManager.Instance.PlayerLook.Value,
         };
         playerCamera.UpdateRotation(cameraInput);
 

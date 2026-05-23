@@ -17,7 +17,7 @@ AudioMixerController:
   m_UpdateMode: 0
   m_ExposedParameters:
   - guid: be0f5395a7e20b840ab3069b6430d4e0
-    name: EffectVolume
+    name: EffectsVolume
   - guid: 36e06bec566eab1449435fd0f82ec949
     name: MasterVolume
   - guid: 4f7907facd48d5545b2d5cab1f432f8b
@@ -98,7 +98,7 @@ AudioMixerGroupController:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Effect
+  m_Name: Effects
   m_AudioMixer: {fileID: 24100000}
   m_GroupID: 1e3b063bcfdd81941afe84c218be4aa8
   m_Children: []

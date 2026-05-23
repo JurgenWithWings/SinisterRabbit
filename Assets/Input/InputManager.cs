@@ -208,7 +208,12 @@ public class InputManager : MonoBehaviour, IPlayerActions, IOfficeActions, IUIAc
         DefaultHandle(context);
         if (context.performed || context.canceled) {
             Vector2 value = context.ReadValue<Vector2>();
-            PlayerLook.SetAndInvoke(value, value, context);
+            Vector2 editedValue = value;
+            editedValue *= PlayerSettings.MouseSensitivity;
+            if (PlayerSettings.IsInvertedMouseY) {
+                editedValue.y = -editedValue.y;
+            }
+            PlayerLook.SetAndInvoke(editedValue, value, context);
         }
     }
     
