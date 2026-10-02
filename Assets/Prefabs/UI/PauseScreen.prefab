@@ -2719,14 +2719,6 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -269.96066
       objectReference: {fileID: 0}
-    - target: {fileID: 4799442414475026857, guid: 663cb7a254d2b6c4f9d00a371ea655b4, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: -403.2386
-      objectReference: {fileID: 0}
-    - target: {fileID: 4799442414475026857, guid: 663cb7a254d2b6c4f9d00a371ea655b4, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -0.055603027
-      objectReference: {fileID: 0}
     - target: {fileID: 5071688945785104269, guid: 663cb7a254d2b6c4f9d00a371ea655b4, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -2847,6 +2839,26 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6782262408195019244, guid: 663cb7a254d2b6c4f9d00a371ea655b4, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6782262408195019244, guid: 663cb7a254d2b6c4f9d00a371ea655b4, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6782262408195019244, guid: 663cb7a254d2b6c4f9d00a371ea655b4, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6782262408195019244, guid: 663cb7a254d2b6c4f9d00a371ea655b4, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6782262408195019244, guid: 663cb7a254d2b6c4f9d00a371ea655b4, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6800470013591855617, guid: 663cb7a254d2b6c4f9d00a371ea655b4, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -2906,10 +2918,6 @@ PrefabInstance:
     - target: {fileID: 6852648982717040839, guid: 663cb7a254d2b6c4f9d00a371ea655b4, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6998246610928339539, guid: 663cb7a254d2b6c4f9d00a371ea655b4, type: 3}
-      propertyPath: m_fontSize
-      value: 18
       objectReference: {fileID: 0}
     - target: {fileID: 7035531015883259110, guid: 663cb7a254d2b6c4f9d00a371ea655b4, type: 3}
       propertyPath: m_AnchorMax.y

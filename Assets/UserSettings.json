@@ -1,0 +1,17 @@
+{
+  "ControllerUI": 0,
+  "Resolution": 0,
+  "DisplayMode": 1,
+  "FramerateLimit": 0,
+  "VSync": false,
+  "QualityPreset": 3,
+  "MouseSensitivity": 0.18,
+  "ControllerSensitivity": 150.0,
+  "IsInvertedMouseY": false,
+  "InnerDeadzone": 0.125,
+  "OuterDeadzone": 0.125,
+  "MasterVolume": 80.0,
+  "MusicVolume": 100.0,
+  "AmbientVolume": 100.0,
+  "EffectsVolume": 100.0
+}
