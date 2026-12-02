@@ -46,5 +46,6 @@ public class CamCanvasController : MonoBehaviour {
         OnButtonPressed?.Invoke(cam);
         
         camName.text = cam.gameObject.name;
+        canvas.worldCamera = cam.cam;
     }
 }
